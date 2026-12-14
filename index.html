@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/default.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -33,13 +35,16 @@
 <main>
 <!-- 메인비주얼 -->
 <section id="top" class="visual">
+	<div class="visual-bg" aria-hidden="true">
+		<video src="images/mainvisual.mp4" poster="images/mainvisual_poster.jpg" autoplay muted loop playsinline></video>
+	</div>
 	<div class="inner">
 		<div class="visual-txt">
 			<img src="images/main_symbol.png" alt="" class="visual-symbol" aria-hidden="true">
-			<h2 class="visual-tit"><span class="en">Clean Air, Engineered by System</span><strong>AIR FORCE ONE</strong></h2>
-			<p class="visual-sub">시스템과 살균 기술로 에어컨 청소의 표준을 만듭니다</p>
+			<h2 class="visual-tit" data-aos="fade-up"><span class="en">Clean Air, Engineered by System</span><strong>AIR FORCE ONE</strong></h2>
+			<p class="visual-sub" data-aos="fade-up" data-aos-delay="150">시스템과 살균 기술로 에어컨 청소의 표준을 만듭니다</p>
 		</div>
-		<ul class="visual-stats">
+		<ul class="visual-stats" data-aos="fade-up" data-aos-delay="300" data-aos-offset="0">
 			<li><p class="num"><strong>2018</strong><span>년~</span></p><p class="txt">HVAC 케어 업력</p></li>
 			<li><p class="num"><strong>27,000</strong><span>개 건물</span></p><p class="txt">에스텍시스템 본계약 대상</p></li>
 			<li><p class="num"><strong>4</strong><span>건 출원</span></p><p class="txt">핵심기술 특허</p></li>
@@ -52,37 +57,37 @@
 <section id="about" class="sec about">
 	<div class="inner">
 		<div class="about-txt">
-			<div class="about-top">
+			<div class="about-top" data-aos="fade-right">
 				<p class="sec-label">회사소개</p>
 				<h2 class="sec-tit">ABOUT US</h2>
 				<p class="about-lead">사람의 손에 의존하던 에어컨 청소를, <br><em>시스템과 살균 기술</em>로 표준화합니다.</p>
 				<p class="about-desc">(주)에어포스원은 2018년부터 HVAC(공조) 케어 사업을 이어온 <br>에어컨 클리닝 · 공조 전문 기업입니다. 정밀한 시스템 세척과 HOCl 살균을 결합해, <br>누구나 동일한 품질을 제공하는 전국 에어컨 청소 네트워크를 구축합니다.</p>
 			</div>
-			<dl class="about-info">
+			<dl class="about-info" data-aos="fade-up" data-aos-delay="150">
 				<div><dt>대표이사</dt><dd>최성열</dd></div>
 				<div><dt>설립일</dt><dd>2026. 03. 30</dd></div>
 				<div><dt>사업분야</dt><dd>HVAC(공조) 케어 솔루션</dd></div>
 				<div><dt>핵심 제품</dt><dd>에어컨 세척 장비 HOCl 생성장치</dd></div>
 			</dl>
 		</div>
-		<div class="about-img"><img src="images/about_img.png" alt="천장형 에어컨 필터를 분리하는 에어포스원 작업자"></div>
+		<div class="about-img" data-aos="fade-left" data-aos-delay="100"><img src="images/about_img.png" alt="천장형 에어컨 필터를 분리하는 에어포스원 작업자"></div>
 	</div>
 </section>
 
 <!-- 솔루션 -->
 <section id="solution" class="sec solution">
 	<div class="inner">
-		<div class="sec-head">
+		<div class="sec-head" data-aos="fade-up">
 			<p class="sec-label">솔루션</p>
 			<h2 class="sec-tit">SOLUTION</h2>
 			<p class="sec-desc">프레임 고정형 세척 시스템 + HOCl 생성장치</p>
 		</div>
 		<div class="solution-wrap">
-			<div class="solution-img"><img src="images/solution_img.jpg" alt="에어포스원 프레임 고정형 세척 시스템과 HOCl 생성장치"></div>
+			<div class="solution-img" data-aos="fade-right"><img src="images/solution_img.jpg" alt="에어포스원 프레임 고정형 세척 시스템과 HOCl 생성장치"></div>
 			<ul class="solution-list">
-				<li><span class="num">01</span><div><h3>시스템화된 정밀 세척</h3><p>장비를 사람이 들지 않고 프레임에 고정된 시스템으로 운용합니다. <br>벽걸이·스탠드·천장형 등 일반 에어컨 전반을 보다 정밀하고 효과적으로 세척합니다.</p></div></li>
-				<li><span class="num">02</span><div><h3>HOCl 생성장치 내장 — 세척과 살균을 한 번에</h3><p>HOCl(차아염소산수)을 이용한 청소로 에어컨 내부의 <br>세균·곰팡이까지 잡는 위생 세척을 제공합니다.</p></div></li>
-				<li><span class="num">03</span><div><h3>누구나 같은 품질 — 표준화·확장성</h3><p>숙련도 의존을 줄인 표준 공정으로 청년·시니어 창업자도 빠르게 동일 품질의 서비스를 제공합니다. <br>전국 네트워크 확장의 기반입니다.</p></div></li>
+				<li data-aos="fade-left"><span class="num">01</span><div><h3>시스템화된 정밀 세척</h3><p>장비를 사람이 들지 않고 프레임에 고정된 시스템으로 운용합니다. <br>벽걸이·스탠드·천장형 등 일반 에어컨 전반을 보다 정밀하고 효과적으로 세척합니다.</p></div></li>
+				<li data-aos="fade-left" data-aos-delay="150"><span class="num">02</span><div><h3>HOCl 생성장치 내장 — 세척과 살균을 한 번에</h3><p>HOCl(차아염소산수)을 이용한 청소로 에어컨 내부의 <br>세균·곰팡이까지 잡는 위생 세척을 제공합니다.</p></div></li>
+				<li data-aos="fade-left" data-aos-delay="300"><span class="num">03</span><div><h3>누구나 같은 품질 — 표준화·확장성</h3><p>숙련도 의존을 줄인 표준 공정으로 청년·시니어 창업자도 빠르게 동일 품질의 서비스를 제공합니다. <br>전국 네트워크 확장의 기반입니다.</p></div></li>
 			</ul>
 		</div>
 	</div>
@@ -91,23 +96,23 @@
 <!-- 세정공정 -->
 <section id="process" class="sec process">
 	<div class="inner w1400">
-		<div class="sec-head">
+		<div class="sec-head" data-aos="fade-up">
 			<p class="sec-label en">CORE TECHNOLOGY</p>
 			<h2 class="process-tit">세계 최초 <em>5단계 완전분해</em> 자동 세정 공정</h2>
 			<p class="sec-desc">기존 인력 의존형 단순 세척에서, 장비 기반 자동 공정을 통한 균일한 품질을 구현합니다.</p>
 		</div>
 		<ol class="step-list">
-			<li><div class="img"><img src="images/step01.png" alt=""></div><p class="step">STEP01</p><h3>정밀스캔</h3><p class="txt">IoT 센서로 오염도, 풍속, <br>소비전력 정밀 측정</p></li>
-			<li class="on"><div class="img"><img src="images/step02.png" alt=""></div><p class="step">STEP02</p><h3>세제분사</h3><p class="txt">특수세제 균일 자동분사 <br>잔류 세제 없는 친환경 배합</p></li>
-			<li><div class="img"><img src="images/step03.png" alt=""></div><p class="step">STEP03</p><h3>고온스팀</h3><p class="txt">고온 스팀으로 세균, <br>곰팡이 완전 살균 처리</p></li>
-			<li><div class="img"><img src="images/step04.png" alt=""></div><p class="step">STEP04</p><h3>고압세척</h3><p class="txt">고압 워터젯으로 <br>열교환기 오염물 완전 제거</p></li>
-			<li><div class="img"><img src="images/step05.png" alt=""></div><p class="step">STEP05</p><h3>에어건조</h3><p class="txt">강력 에어로 잔류 수분 제거 <br>결로 및 재오염 방지</p></li>
+			<li class="on" data-aos="fade-up"><div class="img"><img src="images/step01.png" alt=""></div><p class="step">STEP01</p><h3>정밀스캔</h3><p class="txt">IoT 센서로 오염도, 풍속, <br>소비전력 정밀 측정</p></li>
+			<li data-aos="fade-up" data-aos-delay="100"><div class="img"><img src="images/step02.png" alt=""></div><p class="step">STEP02</p><h3>세제분사</h3><p class="txt">특수세제 균일 자동분사 <br>잔류 세제 없는 친환경 배합</p></li>
+			<li data-aos="fade-up" data-aos-delay="200"><div class="img"><img src="images/step03.png" alt=""></div><p class="step">STEP03</p><h3>고온스팀</h3><p class="txt">고온 스팀으로 세균, <br>곰팡이 완전 살균 처리</p></li>
+			<li data-aos="fade-up" data-aos-delay="300"><div class="img"><img src="images/step04.png" alt=""></div><p class="step">STEP04</p><h3>고압세척</h3><p class="txt">고압 워터젯으로 <br>열교환기 오염물 완전 제거</p></li>
+			<li data-aos="fade-up" data-aos-delay="400"><div class="img"><img src="images/step05.png" alt=""></div><p class="step">STEP05</p><h3>에어건조</h3><p class="txt">강력 에어로 잔류 수분 제거 <br>결로 및 재오염 방지</p></li>
 		</ol>
 		<ul class="point-list">
-			<li><h3>품질 표준화</h3><p>완전분해 자동 세정으로 <br>전국 균일 품질</p></li>
-			<li><h3>데이터 증명</h3><p>IoT 수치 기반으로 작업 전후 <br>성과를 객관적으로 증명</p></li>
-			<li><h3>ESG 지원</h3><p>실내공기질 관리법 대응, <br>ESG 리포트 자동 발행</p></li>
-			<li><h3>장비 기반 자동 공정</h3><p>인력 의존 최소화로 <br>안정적·효율적 운영</p></li>
+			<li data-aos="fade-up"><h3>품질 표준화</h3><p>완전분해 자동 세정으로 <br>전국 균일 품질</p></li>
+			<li data-aos="fade-up" data-aos-delay="100"><h3>데이터 증명</h3><p>IoT 수치 기반으로 작업 전후 <br>성과를 객관적으로 증명</p></li>
+			<li data-aos="fade-up" data-aos-delay="200"><h3>ESG 지원</h3><p>실내공기질 관리법 대응, <br>ESG 리포트 자동 발행</p></li>
+			<li data-aos="fade-up" data-aos-delay="300"><h3>장비 기반 자동 공정</h3><p>인력 의존 최소화로 <br>안정적·효율적 운영</p></li>
 		</ul>
 	</div>
 </section>
@@ -115,11 +120,11 @@
 <!-- 특장점 -->
 <section id="feature" class="sec feature">
 	<div class="inner">
-		<div class="sec-head">
+		<div class="sec-head" data-aos="fade-up">
 			<p class="sec-label">왜 에어포스원인가</p>
 			<h2 class="feature-tit">가전사 수준의 표준 품질을, <br><em>합리적인 가격과 접근성으로 살균까지</em></h2>
 		</div>
-		<div class="tbl-wrap">
+		<div class="tbl-wrap" data-aos="fade-up" data-aos-delay="100">
 			<table class="tbl-compare">
 				<caption>에어컨 세척 서비스 비교</caption>
 				<colgroup><col class="c1"><col class="c2"><col class="c2"><col class="c2"><col class="c3"></colgroup>
@@ -148,11 +153,11 @@
 <section id="tech" class="tech">
 	<div class="tech-top">
 		<div class="inner w1400">
-			<div class="tech-head">
+			<div class="tech-head" data-aos="fade-up">
 				<p class="sec-label">핵심 기술</p>
 				<h2 class="sec-tit">TECHNOLOGY</h2>
 			</div>
-			<div class="tech-row">
+			<div class="tech-row" data-aos="fade-up" data-aos-delay="150">
 				<p class="tech-name">HOCl</p>
 				<div class="tech-txt">
 					<p>HOCl(차아염소산수)은 식약처 「식품첨가물의 기준 및 규격」에 등재된 살균제입니다. <br>에어포스원 시스템은 HOCl 생성장치를 내장해, 세척 과정에서 세균·곰팡이까지 함께 관리합니다.</p>
@@ -162,8 +167,8 @@
 		</div>
 	</div>
 	<div class="inner">
-		<div class="tech-card">
-			<div class="hub">
+		<div class="tech-card" data-aos="fade-up" data-aos-offset="80">
+			<div class="hub" data-aos="zoom-in" data-aos-delay="200">
 				<img src="images/hocl_circle.png" alt="" class="hub-line" aria-hidden="true">
 				<div class="hub-center"><strong>HOCl</strong><span>차아염소산수 살균</span></div>
 				<ul class="hub-nodes">
@@ -176,10 +181,10 @@
 				</ul>
 			</div>
 			<ul class="tech-list">
-				<li><h3>식약처 식품용 살균제 7품목</h3><p>식품용 살균제 7품목 및 기구등 살균소독제 13품목에 <br>차아염소산수 포함</p></li>
-				<li><h3>NaOCl(락스) 대비 우수</h3><p>인체 무독·환경부하가 적고 고효율 살균소독력 보유 <br>(정부 정책브리핑)</p></li>
-				<li><h3>장비 내장 생성장치</h3><p>세척 현장에서 HOCl을 생성·적용 → 별도 살균액 운송·보관 부담 경감</p></li>
-				<li><h3>HOCl 원료 본사 공급</h3><p>청소 건수에 비례해 원료 수요 발생 → 본사의 지속적 원료 매출원</p></li>
+				<li data-aos="fade-left" data-aos-delay="200"><h3>식약처 식품용 살균제 7품목</h3><p>식품용 살균제 7품목 및 기구등 살균소독제 13품목에 <br>차아염소산수 포함</p></li>
+				<li data-aos="fade-left" data-aos-delay="300"><h3>NaOCl(락스) 대비 우수</h3><p>인체 무독·환경부하가 적고 고효율 살균소독력 보유 <br>(정부 정책브리핑)</p></li>
+				<li data-aos="fade-left" data-aos-delay="400"><h3>장비 내장 생성장치</h3><p>세척 현장에서 HOCl을 생성·적용 → 별도 살균액 운송·보관 부담 경감</p></li>
+				<li data-aos="fade-left" data-aos-delay="500"><h3>HOCl 원료 본사 공급</h3><p>청소 건수에 비례해 원료 수요 발생 → 본사의 지속적 원료 매출원</p></li>
 			</ul>
 		</div>
 	</div>
@@ -188,18 +193,18 @@
 <!-- 연혁 -->
 <section id="history" class="sec history">
 	<div class="inner">
-		<div class="sec-head">
+		<div class="sec-head" data-aos="fade-up">
 			<p class="sec-label">주요 연혁</p>
 			<h2 class="sec-tit">HISTORY</h2>
 			<p class="sec-desc">2018년부터 이어온 HVAC 케어 — 삼성그룹 계열 에스텍시스템과 본계약까지</p>
 		</div>
 		<ol class="timeline">
-			<li class="up"><span class="date">2018.04</span><div class="txt"><h3>회사 설립</h3><p>아이알인터내셔널 창업 <br>HVAC 케어 사업 시작</p></div></li>
-			<li class="down"><span class="date">2023.09</span><div class="txt"><h3>MOU 체결</h3><p>에스텍시스템(삼성그룹 계열)과 <br>1차 서비스 협력 MOU</p></div></li>
-			<li class="up"><span class="date">2023.12</span><div class="txt"><h3>특허 출원</h3><p>BM특허 포함 <br>핵심기술 특허 3건 출원</p></div></li>
-			<li class="down"><span class="date">2024.02</span><div class="txt"><h3>법인 전환</h3><p>㈜에어포스원으로 <br>법인명 전환 및 체계 강화</p></div></li>
-			<li class="up"><span class="date">2024.06</span><div class="txt"><h3>본계약 체결</h3><p>에스텍시스템 서비스 협력 <br>전국 27,000개 건물 대상</p></div></li>
-			<li class="down on"><span class="date">2026.03</span><div class="txt"><h3>신법인 설립 · 입주</h3><p>㈜에어포스원 재설립 <br>대구 테크노파크 제3산단 입주</p></div></li>
+			<li class="up" data-aos="fade-up"><span class="date">2018.04</span><div class="txt"><h3>회사 설립</h3><p>아이알인터내셔널 창업 <br>HVAC 케어 사업 시작</p></div></li>
+			<li class="down" data-aos="fade-up" data-aos-delay="120"><span class="date">2023.09</span><div class="txt"><h3>MOU 체결</h3><p>에스텍시스템(삼성그룹 계열)과 <br>1차 서비스 협력 MOU</p></div></li>
+			<li class="up" data-aos="fade-up" data-aos-delay="240"><span class="date">2023.12</span><div class="txt"><h3>특허 출원</h3><p>BM특허 포함 <br>핵심기술 특허 3건 출원</p></div></li>
+			<li class="down" data-aos="fade-up" data-aos-delay="360"><span class="date">2024.02</span><div class="txt"><h3>법인 전환</h3><p>㈜에어포스원으로 <br>법인명 전환 및 체계 강화</p></div></li>
+			<li class="up" data-aos="fade-up" data-aos-delay="480"><span class="date">2024.06</span><div class="txt"><h3>본계약 체결</h3><p>에스텍시스템 서비스 협력 <br>전국 27,000개 건물 대상</p></div></li>
+			<li class="down on" data-aos="fade-up" data-aos-delay="600"><span class="date">2026.03</span><div class="txt"><h3>신법인 설립 · 입주</h3><p>㈜에어포스원 재설립 <br>대구 테크노파크 제3산단 입주</p></div></li>
 		</ol>
 	</div>
 </section>
@@ -223,6 +228,7 @@
 <a href="#top" class="btn-top" aria-label="맨 위로"></a>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script src="js/script.js"></script>
 </body>
 </html>

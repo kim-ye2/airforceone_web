@@ -1,4 +1,8 @@
 $(function(){
+	/* ===== AOS 스크롤 애니메이션 ===== */
+	AOS.init({duration:800, easing:'ease-out-cubic', offset:120, once:true});
+	$(window).on('load', function(){ AOS.refresh(); });
+
 	var $win = $(window);
 	var $header = $('#header');
 	var $gnb = $('.gnb');
@@ -53,8 +57,38 @@ $(function(){
 	$win.on('scroll', onScroll);
 	onScroll();
 
-	/* ===== 세정공정 카드: 마우스 올린 카드 강조 ===== */
-	$('.step-list li').on('mouseenter focusin', function(){
-		$(this).addClass('on').siblings().removeClass('on');
-	});
+	/* ===== 세정공정 카드: STEP01~05 자동 순환 ===== */
+	var $steps = $('.step-list li');
+	var stepIdx = 0;
+	var stepTimer = null;
+	var STEP_DELAY = 2000; // 단계 전환 간격(ms)
+
+	function setStep(n){
+		stepIdx = n % $steps.length;
+		$steps.removeClass('on').eq(stepIdx).addClass('on');
+	}
+	function startStep(){
+		if(stepTimer) return;
+		stepTimer = setInterval(function(){ setStep(stepIdx + 1); }, STEP_DELAY);
+	}
+	function stopStep(){
+		clearInterval(stepTimer);
+		stepTimer = null;
+	}
+	// 섹션이 화면에 보일 때만 돌고, 처음 들어올 때는 STEP01부터 시작
+	var stepStarted = false;
+	function checkStep(){
+		var $sec = $('#process');
+		var top = $sec.offset().top, bottom = top + $sec.outerHeight();
+		var st = $win.scrollTop(), sb = st + $win.height();
+		var inView = sb > top + 200 && st < bottom - 200;
+		if(inView){
+			if(!stepStarted){ stepStarted = true; setStep(0); }
+			startStep();
+		}else{
+			stopStep();
+		}
+	}
+	$win.on('scroll resize', checkStep);
+	checkStep();
 });
