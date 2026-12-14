@@ -1,191 +1,228 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-
 <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1" name="viewport">
-    <title>AIR FORCE ONE</title>
-    <meta content="" name="keywords" />
-    <meta content="website" property="og:type">
-    <meta content="template" property="og:url">
-    <meta content="yes" name="apple-mobile-web-app-capable">
-   	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes" />
-   	<meta name="keywords" content="(주)에어포스원, AIR FORCE ONE, AIRFORCEONE, 에어포스원" />
-
-    <!-- css -->
-    <link rel="stylesheet" crossorigin="" href="css/default.css">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" as="style" crossorigin
-        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
-
-    <link href="/favicon.ico" rel="icon">
-    <!-- jq -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
-    <!-- AOS (스크롤 애니메이션) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <!-- Slick Slider (배너, 캐러셀) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <!-- jQuery Easing (jQuery animate()에 easing 효과 추가) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.easing/1.4.1/jquery.easing.min.js"></script>
-    <script src="js/pub.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에어포스원 | 에어컨 클리닝 · 공조 전문 기업</title>
+<meta name="description" content="에어컨 세척 × HOCl 살균 솔루션. 시스템과 살균 기술로 에어컨 청소의 표준을 만듭니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div id="wrap">
-        <!--- Header // S --->
-       	<div id="header">
-            <div class="header_in ">
-                <h1><a href="/index.php"><img src="images/logo.png" alt="(주)에어포스원"></a></h1>
-                <div id="menu">
-                    <ul>
-                        <li><a href="page/intro.html" target="_self">회사소개</a>
-                            <dl>
-                                <dd><a href="page/intro.html">인사말</a></dd>
-                                <dd><a href="page/organi.html">조직도</a></dd>
-                                <dd><a href="page/location.html">오시는길</a></dd>
-                            </dl>
-                        </li>
-                        <li><a href="page/business01.html" target="_self">사업영역</a>
-                            <dl>
-                                <dd><a href="page/business01.html">시스템구축</a></dd>
-                                <dd><a href="page/business02.html">유지관리</a></dd>
-                            </dl>
-                        </li>
-                        <li><a href="page/prodcut01.html" target="_self">제품소개</a>
-                            <dl>
-                                <dd><a href="page/prodcut01.html">Dell Product</a></dd>
-                                <dd><a href="page/product02.html">Virtualization</a></dd>
-                                <dd><a href="page/product03.html">Red Hat</a></dd>
-                                <dd><a href="page/prodcut04.html">Network</a></dd>
-                            </dl>
-                        </li>
-                        <li><a href="page/inquiry.html" target="_self">제품문의 및 견적요청</a>
-                            <dl>
-                                <dd><a href="page/inquiry.html">제품문의 및 견적요청</a></dd>
-                            </dl>
-                        </li>
-                    </ul>
-                </div>
-                <p class="btns">
-                    <a class="menuBtn mo"></a>
-                </p>
-            </div>            
-        </div>        
-        <!--- Header // E --->
 
-        <!-- 모바일 Menu // S -->
-        <div id="menuArea" class="header_mobile" >
-            <div class="menuList">
-                <button type="button" class="btnMenu_mClose" title="Close">Close</button>
-                <ul class="list">	
-                    <li>
-                        <a class="dropdown-toggle">회사소개<i></i></a>
-                        <ul class="sMenu">
-                            <li><a href="page/intro.html">인사말</a></li>
-                            <li><a href="page/organi.html">조직도</a></li>
-                            <li><a href="page/location.html">오시는길</a></li>
-                        </ul>
-                    </li>
+<!-- HEADER -->
+<header id="header" class="header">
+	<h1 class="logo"><a href="#top"><img src="images/logo_header.png" alt="AIR FORCE ONE 에어컨 클리닝·공조 전문 기업"></a></h1>
+	<nav class="gnb" aria-label="주요 메뉴">
+		<ul>
+			<li><a href="#about">회사소개</a></li>
+			<li><a href="#solution">솔루션</a></li>
+			<li><a href="#process">세정공정</a></li>
+			<li><a href="#feature">특장점</a></li>
+			<li><a href="#tech">핵심기술</a></li>
+			<li><a href="#history">연혁</a></li>
+		</ul>
+	</nav>
+	<a href="tel:053-353-0788" class="hd-call"><span>상담문의</span><strong>053-353-0788</strong></a>
+	<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
 
-                    <li>
-                        <a class="dropdown-toggle">사업영역<i></i></a>
-                        <ul class="sMenu">
-                            <li><a href="page/business01.html">시스템구축</a></li>
-                            <li><a href="page/business02.html">유지관리</a></li>
-                        </ul>
-                    </li>			
-                    
-                    <li>
-                        <a class="dropdown-toggle">제품소개<i></i></a>
-                        <ul class="sMenu">
-                            <li><a href="page/prodcut01.html">Dell Product</a></li>
-                            <li><a href="page/product02.html">Virtualization</a></li>
-                            <li><a href="page/product03.html">Red Hat</a></li>
-                            <li><a href="page/prodcut04.html">Network</a></li>
-                        </ul>
-                    </li>		
+<main>
+<!-- 메인비주얼 -->
+<section id="top" class="visual">
+	<div class="inner">
+		<div class="visual-txt">
+			<img src="images/main_symbol.png" alt="" class="visual-symbol" aria-hidden="true">
+			<h2 class="visual-tit"><span class="en">Clean Air, Engineered by System</span><strong>AIR FORCE ONE</strong></h2>
+			<p class="visual-sub">시스템과 살균 기술로 에어컨 청소의 표준을 만듭니다</p>
+		</div>
+		<ul class="visual-stats">
+			<li><p class="num"><strong>2018</strong><span>년~</span></p><p class="txt">HVAC 케어 업력</p></li>
+			<li><p class="num"><strong>27,000</strong><span>개 건물</span></p><p class="txt">에스텍시스템 본계약 대상</p></li>
+			<li><p class="num"><strong>4</strong><span>건 출원</span></p><p class="txt">핵심기술 특허</p></li>
+			<li><p class="num"><strong>5</strong><span>단계</span></p><p class="txt">완전분해 자동 세정 공정</p></li>
+		</ul>
+	</div>
+</section>
 
-                    <li>
-                        <a class="dropdown-toggle">제품문의 및 견적요청<i></i></a>
-                        <ul class="sMenu">
-                            <li><a href="page/inquiry.html">제품문의 및 견적요청</a></li>
-                        </ul>
-                    </li>               
-                </ul>
-            </div>
-        </div>
-        <!-- 모바일 Menu // E-->
+<!-- 회사소개 -->
+<section id="about" class="sec about">
+	<div class="inner">
+		<div class="about-txt">
+			<div class="about-top">
+				<p class="sec-label">회사소개</p>
+				<h2 class="sec-tit">ABOUT US</h2>
+				<p class="about-lead">사람의 손에 의존하던 에어컨 청소를, <br><em>시스템과 살균 기술</em>로 표준화합니다.</p>
+				<p class="about-desc">(주)에어포스원은 2018년부터 HVAC(공조) 케어 사업을 이어온 <br>에어컨 클리닝 · 공조 전문 기업입니다. 정밀한 시스템 세척과 HOCl 살균을 결합해, <br>누구나 동일한 품질을 제공하는 전국 에어컨 청소 네트워크를 구축합니다.</p>
+			</div>
+			<dl class="about-info">
+				<div><dt>대표이사</dt><dd>최성열</dd></div>
+				<div><dt>설립일</dt><dd>2026. 03. 30</dd></div>
+				<div><dt>사업분야</dt><dd>HVAC(공조) 케어 솔루션</dd></div>
+				<div><dt>핵심 제품</dt><dd>에어컨 세척 장비 HOCl 생성장치</dd></div>
+			</dl>
+		</div>
+		<div class="about-img"><img src="images/about_img.png" alt="천장형 에어컨 필터를 분리하는 에어포스원 작업자"></div>
+	</div>
+</section>
 
+<!-- 솔루션 -->
+<section id="solution" class="sec solution">
+	<div class="inner">
+		<div class="sec-head">
+			<p class="sec-label">솔루션</p>
+			<h2 class="sec-tit">SOLUTION</h2>
+			<p class="sec-desc">프레임 고정형 세척 시스템 + HOCl 생성장치</p>
+		</div>
+		<div class="solution-wrap">
+			<div class="solution-img"><img src="images/solution_img.jpg" alt="에어포스원 프레임 고정형 세척 시스템과 HOCl 생성장치"></div>
+			<ul class="solution-list">
+				<li><span class="num">01</span><div><h3>시스템화된 정밀 세척</h3><p>장비를 사람이 들지 않고 프레임에 고정된 시스템으로 운용합니다. <br>벽걸이·스탠드·천장형 등 일반 에어컨 전반을 보다 정밀하고 효과적으로 세척합니다.</p></div></li>
+				<li><span class="num">02</span><div><h3>HOCl 생성장치 내장 — 세척과 살균을 한 번에</h3><p>HOCl(차아염소산수)을 이용한 청소로 에어컨 내부의 <br>세균·곰팡이까지 잡는 위생 세척을 제공합니다.</p></div></li>
+				<li><span class="num">03</span><div><h3>누구나 같은 품질 — 표준화·확장성</h3><p>숙련도 의존을 줄인 표준 공정으로 청년·시니어 창업자도 빠르게 동일 품질의 서비스를 제공합니다. <br>전국 네트워크 확장의 기반입니다.</p></div></li>
+			</ul>
+		</div>
+	</div>
+</section>
 
-        <!-- S:: 메인비주얼 -->
-        <div id="mainvisual">
-           
-        </div>
-        <!-- E:: 메인비주얼 -->
+<!-- 세정공정 -->
+<section id="process" class="sec process">
+	<div class="inner w1400">
+		<div class="sec-head">
+			<p class="sec-label en">CORE TECHNOLOGY</p>
+			<h2 class="process-tit">세계 최초 <em>5단계 완전분해</em> 자동 세정 공정</h2>
+			<p class="sec-desc">기존 인력 의존형 단순 세척에서, 장비 기반 자동 공정을 통한 균일한 품질을 구현합니다.</p>
+		</div>
+		<ol class="step-list">
+			<li><div class="img"><img src="images/step01.png" alt=""></div><p class="step">STEP01</p><h3>정밀스캔</h3><p class="txt">IoT 센서로 오염도, 풍속, <br>소비전력 정밀 측정</p></li>
+			<li class="on"><div class="img"><img src="images/step02.png" alt=""></div><p class="step">STEP02</p><h3>세제분사</h3><p class="txt">특수세제 균일 자동분사 <br>잔류 세제 없는 친환경 배합</p></li>
+			<li><div class="img"><img src="images/step03.png" alt=""></div><p class="step">STEP03</p><h3>고온스팀</h3><p class="txt">고온 스팀으로 세균, <br>곰팡이 완전 살균 처리</p></li>
+			<li><div class="img"><img src="images/step04.png" alt=""></div><p class="step">STEP04</p><h3>고압세척</h3><p class="txt">고압 워터젯으로 <br>열교환기 오염물 완전 제거</p></li>
+			<li><div class="img"><img src="images/step05.png" alt=""></div><p class="step">STEP05</p><h3>에어건조</h3><p class="txt">강력 에어로 잔류 수분 제거 <br>결로 및 재오염 방지</p></li>
+		</ol>
+		<ul class="point-list">
+			<li><h3>품질 표준화</h3><p>완전분해 자동 세정으로 <br>전국 균일 품질</p></li>
+			<li><h3>데이터 증명</h3><p>IoT 수치 기반으로 작업 전후 <br>성과를 객관적으로 증명</p></li>
+			<li><h3>ESG 지원</h3><p>실내공기질 관리법 대응, <br>ESG 리포트 자동 발행</p></li>
+			<li><h3>장비 기반 자동 공정</h3><p>인력 의존 최소화로 <br>안정적·효율적 운영</p></li>
+		</ul>
+	</div>
+</section>
 
-        
-        <!---section01 // S -->
-         <div class="section01">
-           
-         </div>         
-        <!---section01 // E -->
+<!-- 특장점 -->
+<section id="feature" class="sec feature">
+	<div class="inner">
+		<div class="sec-head">
+			<p class="sec-label">왜 에어포스원인가</p>
+			<h2 class="feature-tit">가전사 수준의 표준 품질을, <br><em>합리적인 가격과 접근성으로 살균까지</em></h2>
+		</div>
+		<div class="tbl-wrap">
+			<table class="tbl-compare">
+				<caption>에어컨 세척 서비스 비교</caption>
+				<colgroup><col class="c1"><col class="c2"><col class="c2"><col class="c2"><col class="c3"></colgroup>
+				<thead>
+					<tr>
+						<th scope="col">구분</th>
+						<th scope="col"><strong>가전사 정식 서비스</strong><span>삼성·LG 계열</span></th>
+						<th scope="col"><strong>지역 분해세척 업체</strong><span>수작업·휴대 고압세척</span></th>
+						<th scope="col"><strong>O2O 플랫폼 입점 사업자</strong><span>숨고·오늘의집 등</span></th>
+						<th scope="col" class="our"><strong>에어포스원</strong><span>시스템형 + HOCl</span></th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr><th scope="row">세척 방식</th><td>표준 프로세스</td><td>작업자 수작업</td><td>사업자별 상이</td><td class="our">고정형 시스템 세척</td></tr>
+					<tr><th scope="row">품질 균일성</th><td>높음</td><td>숙련도 의존</td><td>편차 큼</td><td class="our">장비 기반 표준화</td></tr>
+					<tr><th scope="row">살균 공정</th><td>선택적</td><td>미흡·불확실</td><td>사업자별 상이</td><td class="our">HOCl 현장 생성·적용</td></tr>
+					<tr><th scope="row">가격·접근성</th><td>가격 높음</td><td>가격 낮음</td><td>접근성 높음</td><td class="our">지역 사업자망으로 합리화</td></tr>
+					<tr><th scope="row">확장 구조</th><td>자사 인력 중심</td><td>개별 영세 사업자</td><td>플랫폼 수수료 의존</td><td class="our">본사–지사–지역 사업자</td></tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+</section>
 
+<!-- 핵심기술 -->
+<section id="tech" class="tech">
+	<div class="tech-top">
+		<div class="inner w1400">
+			<div class="tech-head">
+				<p class="sec-label">핵심 기술</p>
+				<h2 class="sec-tit">TECHNOLOGY</h2>
+			</div>
+			<div class="tech-row">
+				<p class="tech-name">HOCl</p>
+				<div class="tech-txt">
+					<p>HOCl(차아염소산수)은 식약처 「식품첨가물의 기준 및 규격」에 등재된 살균제입니다. <br>에어포스원 시스템은 HOCl 생성장치를 내장해, 세척 과정에서 세균·곰팡이까지 함께 관리합니다.</p>
+					<p class="point">세척 현장에서 HOCl을 직접 생성·적용 — 별도 살균액 운송·보관 부담을 덜었습니다.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="inner">
+		<div class="tech-card">
+			<div class="hub">
+				<img src="images/hocl_circle.png" alt="" class="hub-line" aria-hidden="true">
+				<div class="hub-center"><strong>HOCl</strong><span>차아염소산수 살균</span></div>
+				<ul class="hub-nodes">
+					<li class="n1">식약처 등재 살균제</li>
+					<li class="n2">NaOCl(락스) 대비 우수</li>
+					<li class="n3">세척 + 살균 동시 진행</li>
+					<li class="n4">세균 · 곰팡이 관리</li>
+					<li class="n5">장비 내장 현장 생성</li>
+					<li class="n6">친환경 · 저자극</li>
+				</ul>
+			</div>
+			<ul class="tech-list">
+				<li><h3>식약처 식품용 살균제 7품목</h3><p>식품용 살균제 7품목 및 기구등 살균소독제 13품목에 <br>차아염소산수 포함</p></li>
+				<li><h3>NaOCl(락스) 대비 우수</h3><p>인체 무독·환경부하가 적고 고효율 살균소독력 보유 <br>(정부 정책브리핑)</p></li>
+				<li><h3>장비 내장 생성장치</h3><p>세척 현장에서 HOCl을 생성·적용 → 별도 살균액 운송·보관 부담 경감</p></li>
+				<li><h3>HOCl 원료 본사 공급</h3><p>청소 건수에 비례해 원료 수요 발생 → 본사의 지속적 원료 매출원</p></li>
+			</ul>
+		</div>
+	</div>
+</section>
 
-        <!---section02 // S -->
-         <div class="section02">
-           
-         </div>         
-        <!---section02 // E -->
+<!-- 연혁 -->
+<section id="history" class="sec history">
+	<div class="inner">
+		<div class="sec-head">
+			<p class="sec-label">주요 연혁</p>
+			<h2 class="sec-tit">HISTORY</h2>
+			<p class="sec-desc">2018년부터 이어온 HVAC 케어 — 삼성그룹 계열 에스텍시스템과 본계약까지</p>
+		</div>
+		<ol class="timeline">
+			<li class="up"><span class="date">2018.04</span><div class="txt"><h3>회사 설립</h3><p>아이알인터내셔널 창업 <br>HVAC 케어 사업 시작</p></div></li>
+			<li class="down"><span class="date">2023.09</span><div class="txt"><h3>MOU 체결</h3><p>에스텍시스템(삼성그룹 계열)과 <br>1차 서비스 협력 MOU</p></div></li>
+			<li class="up"><span class="date">2023.12</span><div class="txt"><h3>특허 출원</h3><p>BM특허 포함 <br>핵심기술 특허 3건 출원</p></div></li>
+			<li class="down"><span class="date">2024.02</span><div class="txt"><h3>법인 전환</h3><p>㈜에어포스원으로 <br>법인명 전환 및 체계 강화</p></div></li>
+			<li class="up"><span class="date">2024.06</span><div class="txt"><h3>본계약 체결</h3><p>에스텍시스템 서비스 협력 <br>전국 27,000개 건물 대상</p></div></li>
+			<li class="down on"><span class="date">2026.03</span><div class="txt"><h3>신법인 설립 · 입주</h3><p>㈜에어포스원 재설립 <br>대구 테크노파크 제3산단 입주</p></div></li>
+		</ol>
+	</div>
+</section>
+</main>
 
+<!-- FOOTER -->
+<footer class="footer">
+	<div class="inner">
+		<img src="images/logo_footer.png" alt="AIR FORCE ONE 에어컨 클리닝·공조 전문 기업" class="ft-logo">
+		<ul class="ft-info">
+			<li><b>대표</b>최성열</li>
+			<li><b>주소</b>대구광역시 동구 팔공로 53길 130(봉무동) 대구 테크노파크 제3산단</li>
+			<li><b>TEL</b><a href="tel:053-353-0788">053-353-0788</a></li>
+			<li><b>Email</b><a href="mailto:ceo@airforceone.co.kr">ceo@airforceone.co.kr</a></li>
+			<li><b>FAX</b>053-353-0789</li>
+		</ul>
+		<p class="copy">COPYRIGHT© (주)에어포스원 All rights reserved.</p>
+	</div>
+</footer>
 
-        <!---section03 // S -->
-        <div class="section03">
-          
-        </div>
-        <!---section03 // E -->
+<a href="#top" class="btn-top" aria-label="맨 위로"></a>
 
-
-        <!--- Footer // S --->
-        <footer id="footer">
-            <div class="footer_in">
-                <div class="logobox">
-                    <p class="f_logo"><img src="images/foot_logo.png" alt=""></p>
-                    <div class="f_menu">
-                        <a href="">회사소개</a>
-                        <a href="">개인정보처리방침</a>
-                        <a href="">이용약관</a>
-                        <a href="">오시는길</a>
-                    </div>
-                </div>
-                <div class="address">
-                    <h4>(주)다온테크놀로지</h4>
-                    <p class="add"><span>주소</span> 서울특별시 송파구 위례성대로 12길 29, 2층 201호</p>
-                    <p class="add"><span>TEL</span> 02-3424-3810</p>
-                    <p class="add"><span>FAX</span> 02-3424-3811</p>
-                    <p class="copy">Copyright © (주)다온테크놀로지. All rights reserved.</p>
-                </div>
-            </div> 
-        </footer>        
-        <!--- Footer // E --->
-
-        <!-- Sidequick // S --->
-        <div id="sidequick" data-aos="fade-in" data-aos-delay="300">
-            <a href="#wrap" class="go_top">
-              <img src="images/side_top.png" alt="">
-            </a>
-        </div>        
-        <!-- Sidequick // E --->
-    </div>
-    
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
-<script>
-  AOS.init();
-</script>
