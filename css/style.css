@@ -50,7 +50,7 @@ caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0
 .hd-call{display:flex;align-items:center;gap:11px;padding:10px 24px;border:1px solid rgba(255,255,255,.6);border-radius:80px;color:#fff;white-space:nowrap;transition:background .2s}
 .hd-call:hover{background:rgba(255,255,255,.12)}
 .hd-call span{font-size:15px;font-weight:600;line-height:14px}
-.hd-call strong{font-family:'GmarketSans',sans-serif;font-size:17px;font-weight:700;line-height:17px}
+.hd-call strong{font-family:'GmarketSans',sans-serif;font-size:17px;font-weight:700;line-height:18px}
 .btn-menu{display:none;position:relative;width:44px;height:44px}
 .btn-menu span{position:absolute;left:10px;width:24px;height:2px;background:#fff;transition:transform .25s,opacity .25s}
 .btn-menu span:nth-child(1){top:14px}
